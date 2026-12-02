@@ -74,7 +74,7 @@ module "k3s" {
 #   - ttl = 1 (automatic: บังคับเมื่อ proxied) และ comment = "ShopLab <student_id> <env> (terraform)"
 resource "cloudflare_dns_record" "shop" {
   for_each = local.records
- 
+
   zone_id = var.cloudflare_zone_id
   name    = "${each.value}.${var.lab_domain}"
   type    = "A"
