@@ -2,3 +2,14 @@
 #   output "urls"           = module.shop.urls
 #   output "web_public_ips" = module.shop.web_public_ips
 #   output "k3s_public_ip"  = module.shop.k3s_public_ip
+output "urls" {
+  value = module.shop.urls
+}
+
+output "web_public_ips" {
+  value = module.shop.web_public_ips
+}
+
+output "k3s_public_ip" {
+  value = module.shop.k3s_public_ip
+}

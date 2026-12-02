@@ -1,5 +1,8 @@
 # TODO Day 2 · Part A ขั้น A.1: output "urls" = map เช่น { storefront = "https://user07-dev.irobiz.net/", api = "https://..." }
 #   ใช้ for expression วนบน cloudflare_dns_record.shop
+output "urls" {
+  value = { for k, v in cloudflare_dns_record.shop : k => "https://${v.name}/" }
+}
 
 output "web_public_ips" {
   value = var.web_count > 0 ? module.web[0].public_ips : {}

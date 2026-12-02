@@ -7,6 +7,7 @@ variable "env" {
 }
 
 variable "student_id" {
+  #ไม่มี default ต้อง assign
   type = string
 }
 
